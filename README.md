@@ -146,4 +146,4 @@ curl -X POST -F "image=@docs/examples/sample-03-input.jpg" http://127.0.0.1:5000
 
 ## 第三方代码与发布说明
 
-本项目使用 [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5)，保留其 [AGPL-3.0 许可证](backed/yolov5/LICENSE) 和源文件声明，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。公开发布前需确认项目成员授权、数据和权重的再分发权限，以及整体项目的许可证合规性。
+本项目使用 [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5)，保留其 [AGPL-3.0 许可证](backed/yolov5/LICENSE) 和源文件声明，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。
