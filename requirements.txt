@@ -1,0 +1,8 @@
+-r backed/yolov5/requirements.txt
+flask==3.1.2
+flask-cors==6.0.2
+pymysql==1.1.2
+pytest==9.0.2
+numpy==2.2.6
+opencv-python==4.12.0.88
+ultralytics==8.3.246

@@ -1,0 +1,92 @@
+.container {
+  padding: 20rpx;
+}
+
+.detail-section {
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.detail-info {
+  display: flex;
+  margin-bottom: 16rpx;
+}
+
+.detail-label {
+  font-size: 28rpx;
+  color: #666666;
+  width: 160rpx;
+}
+
+.detail-value {
+  font-size: 28rpx;
+  color: #333333;
+  font-weight: 500;
+}
+
+.detail-image {
+  width: 100%;
+  border-radius: 8rpx;
+  border: 1px solid #eeeeee;
+}
+
+.box-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.box-item {
+  display: flex;
+  background-color: #f9f9f9;
+  border-radius: 8rpx;
+  padding: 16rpx;
+  border-left: 4rpx solid #1989fa;
+}
+
+.box-index {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #1989fa;
+  width: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box-info {
+  flex: 1;
+}
+
+.box-row {
+  display: flex;
+  margin-bottom: 8rpx;
+}
+
+.box-row:last-child {
+  margin-bottom: 0;
+}
+
+.box-label {
+  font-size: 24rpx;
+  color: #666666;
+  width: 100rpx;
+}
+
+.box-value {
+  font-size: 24rpx;
+  color: #333333;
+  flex: 1;
+  word-break: break-all;
+}

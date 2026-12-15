@@ -1,0 +1,28 @@
+<view class="container">
+  <button bindtap="chooseImage">选择图片/拍摄照片</button>
+
+  <image
+    wx:if="{{previewImage}}"
+    src="{{previewImage}}"
+    mode="widthFix"
+    class="img"
+  />
+
+  <button
+    wx:if="{{previewImage}}"
+    bindtap="uploadImage"
+    loading="{{loading}}"
+  >
+    开始检测
+  </button>
+
+  <view wx:if="{{result}}">
+    <text class="count">Fry 数量：{{fryCount}}</text>
+
+    <image
+      src="{{resultImage}}"
+      mode="widthFix"
+      class="img"
+    />
+  </view>
+</view>

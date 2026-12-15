@@ -1,0 +1,50 @@
+<view class="container">
+  <view class="detail-section">
+    <text class="section-title">检测结果</text>
+    <view class="detail-info">
+      <text class="detail-label">Fry 数量：</text>
+      <text class="detail-value">{{detailInfo.fry_count}}</text>
+    </view>
+    <view class="detail-info">
+      <text class="detail-label">检测时间：</text>
+      <text class="detail-value">{{detailInfo.formattedTime}}</text>
+    </view>
+  </view>
+
+  <view class="detail-section">
+    <text class="section-title">原始图片</text>
+    <image 
+      src="{{detailInfo.original_image}}" 
+      mode="widthFix"
+      class="detail-image"
+    />
+  </view>
+
+  <view class="detail-section">
+    <text class="section-title">结果图片</text>
+    <image 
+      src="{{detailInfo.result_image}}" 
+      mode="widthFix"
+      class="detail-image"
+    />
+  </view>
+
+  <view class="detail-section" wx:if="{{detailInfo.boxes && detailInfo.boxes.length > 0}}">
+    <text class="section-title">框信息列表</text>
+    <view class="box-list">
+      <view wx:for="{{detailInfo.boxes}}" wx:key="index" class="box-item">
+        <view class="box-index">#{{index + 1}}</view>
+        <view class="box-info">
+          <view class="box-row">
+            <text class="box-label">置信度：</text>
+            <text class="box-value">{{item.formattedConfidence}}</text>
+          </view>
+          <view class="box-row">
+            <text class="box-label">坐标：</text>
+            <text class="box-value">{{item.x1}}, {{item.y1}}, {{item.x2}}, {{item.y2}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

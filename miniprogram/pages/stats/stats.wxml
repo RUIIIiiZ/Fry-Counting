@@ -1,0 +1,48 @@
+<view class="container">
+  <view class="stats-overview">
+    <view class="overview-item">
+      <view class="overview-value">{{totalCount}}</view>
+      <view class="overview-label">总检测次数</view>
+    </view>
+    <view class="overview-item">
+      <view class="overview-value">{{totalFry}}</view>
+      <view class="overview-label">总鱼苗数量</view>
+    </view>
+    <view class="overview-item">
+      <view class="overview-value">{{avgFry}}</view>
+      <view class="overview-label">平均数量</view>
+    </view>
+  </view>
+
+  <view class="stats-section">
+    <text class="section-title">每日检测统计</text>
+    <canvas 
+      canvas-id="statsCanvas"
+      class="stats-canvas"
+      style="width: 100%; height: 400rpx;"
+    ></canvas>
+  </view>
+
+  <view class="stats-section">
+    <text class="section-title">每日统计列表</text>
+    <view class="daily-list">
+      <view wx:if="{{dailyStats.length > 0}}">
+        <view 
+          wx:for="{{dailyStats}}" 
+          wx:key="date" 
+          class="daily-item"
+        >
+          <view class="daily-date">{{item.date}}</view>
+          <view class="daily-info">
+            <view class="daily-count">检测次数：{{item.count}}</view>
+            <view class="daily-fry">鱼苗总数：{{item.totalFry}}</view>
+            <view class="daily-avg">平均数量：{{item.avgFry}}</view>
+          </view>
+        </view>
+      </view>
+      <view wx:else class="empty-tip">
+        <text>暂无统计数据</text>
+      </view>
+    </view>
+  </view>
+</view>

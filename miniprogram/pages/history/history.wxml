@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="history-list">
+    <view wx:if="{{historyList.length > 0}}">
+      <view 
+        wx:for="{{historyList}}" 
+        wx:key="index" 
+        class="history-item"
+        bindtap="viewDetail"
+        data-item="{{item}}"
+        data-index="{{index}}"
+      >
+        <image 
+          src="{{item.result_image}}" 
+          mode="aspectFill"
+          class="history-image"
+        />
+        <view class="history-info">
+          <view class="history-count">Fry 数量：{{item.fry_count}}</view>
+          <view class="history-time">{{item.formattedTime}}</view>
+        </view>
+        <view class="history-arrow">></view>
+      </view>
+    </view>
+    <view wx:else class="empty-tip">
+      <text>暂无检测历史</text>
+    </view>
+  </view>
+</view>

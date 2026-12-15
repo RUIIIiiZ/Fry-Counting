@@ -1,0 +1,21 @@
+# Local IDE / environments
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+miniprogram/project.private.config.json
+# Generated uploads and training runs
+backed/uploads/
+backed/static/
+backed/results/
+backed/yolov5/runs/
+backed/yolov5/mydata/
+*.pt
+!backed/weights/best.pt
+*.zip

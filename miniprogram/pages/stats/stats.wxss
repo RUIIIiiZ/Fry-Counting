@@ -1,0 +1,92 @@
+.container {
+  padding: 20rpx;
+}
+
+.stats-overview {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.overview-item {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin: 0 10rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.overview-value {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #1989fa;
+  margin-bottom: 8rpx;
+}
+
+.overview-label {
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.stats-section {
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.stats-canvas {
+  background-color: #f9f9f9;
+  border-radius: 8rpx;
+}
+
+.daily-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.daily-item {
+  background-color: #f9f9f9;
+  border-radius: 8rpx;
+  padding: 20rpx;
+  border-left: 4rpx solid #1989fa;
+}
+
+.daily-date {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+
+.daily-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.daily-count,
+.daily-fry,
+.daily-avg {
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.empty-tip {
+  text-align: center;
+  padding: 80rpx 0;
+  color: #999999;
+  font-size: 28rpx;
+}
